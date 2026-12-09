@@ -6,3 +6,5 @@ dist/
 npm-debug.log*
 .claude/settings.local.json
 website/.design-audit/
+website/.gstack/
+.vercel/
