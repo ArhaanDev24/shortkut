@@ -1,18 +1,12 @@
 <div align="center">
 
-<img src="resources/icon.png" width="128" alt="ShortKut logo" />
+<img src="docs/header.svg" width="720" alt="ShortKut — your AI coworker, entirely on your desktop" />
 
-# ShortKut
-
-### Your AI coworker — entirely on your desktop.
-
-Tell it what you want in plain English, and watch it work your computer for you.
-No servers. No account. No subscription. Your keys, your machine, your models.
-
+<br/>
 <br/>
 
 [![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows-7444c8?style=for-the-badge)](#install)
-[![Local first](https://img.shields.io/badge/local--first-no%20server-7444c8?style=for-the-badge)](#-private-by-design)
+[![Local first](https://img.shields.io/badge/local--first-no%20server-7444c8?style=for-the-badge)](#private-by-design)
 [![License](https://img.shields.io/badge/license-MIT-c8442f?style=for-the-badge)](#license)
 
 ![Electron](https://img.shields.io/badge/Electron-2b2e3a?style=flat-square&logo=electron&logoColor=white)
@@ -22,13 +16,20 @@ No servers. No account. No subscription. Your keys, your machine, your models.
 
 <br/>
 
+**Tell it what you want in plain English — and watch it work your computer for you.**
+
+<img src="docs/prompt.svg" width="640" alt="Type a request and ShortKut does it" />
+
+<br/>
+<br/>
+
 <img src="docs/preview.png" width="760" alt="ShortKut organizing a Downloads folder" />
 
 </div>
 
----
+<img src="docs/rule.svg" width="100%" alt="" />
 
-## ✨ What is ShortKut?
+## What is ShortKut?
 
 ShortKut is a **local-first desktop agent**. You pick a workspace folder, type a request
 like _"clean up my Downloads"_ or _"message Mummy on WhatsApp that I'll be late"_, and it
@@ -41,15 +42,15 @@ The only network traffic is between your computer and the model provider _you_ c
 > While ShortKut works, a **purple glow** frames your screen and a **crayon** rides your
 > cursor — so you can always see it acting, in real time. One click on **Stop** halts it.
 
-<br/>
+<img src="docs/rule.svg" width="100%" alt="" />
 
-## 🧠 Bring your own brain
+## Bring your own brain
 
 Go completely free and local, or paste a key from any major provider — switch anytime.
 
 | Provider | Model | Notes |
 | --- | --- | --- |
-| 🟢 **Ollama** | Local models | **Free**, offline, nothing leaves your machine |
+| **Ollama** | Local models | **Free**, offline — nothing leaves your machine |
 | **Anthropic** | Claude | Bring your own API key |
 | **OpenAI** | GPT | Bring your own API key |
 | **Google** | Gemini | Generous free tier |
@@ -58,54 +59,54 @@ Go completely free and local, or paste a key from any major provider — switch 
 
 Keys are encrypted by your OS — **macOS Keychain** / **Windows Credential Manager** — and never leave the device.
 
-<br/>
+<img src="docs/rule.svg" width="100%" alt="" />
 
-## 🛠️ What it can do
+## What it can do
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>📁 Files &amp; folders</h3>
+      <h3>Files &amp; folders</h3>
       Lists, reads, writes, renames, and organizes — locked inside the one workspace folder you choose.
     </td>
     <td width="33%" valign="top">
-      <h3>💻 The terminal</h3>
+      <h3>The terminal</h3>
       Runs shell commands, installs apps with Homebrew, scripts anything scriptable — approval-gated.
     </td>
     <td width="33%" valign="top">
-      <h3>🖱️ Your apps</h3>
+      <h3>Your apps</h3>
       Opens and drives real apps — WhatsApp, Notes, Spotify, your browser — clicking and typing like a person.
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <h3>👁️ It can see</h3>
+      <h3>It can see</h3>
       Reads the screen with your computer's native OCR — works even with text-only models. Screenshots are deleted the moment a task ends.
     </td>
     <td width="33%" valign="top">
-      <h3>💬 Your people</h3>
+      <h3>Your people</h3>
       Finds contacts and sends WhatsApp messages — the recipient verified against your address book first.
     </td>
     <td width="33%" valign="top">
-      <h3>⚡ Live &amp; visible</h3>
+      <h3>Live &amp; visible</h3>
       A purple glow and a crayon cursor show it working, plus a daily card tracking tasks, time, and tokens.
     </td>
   </tr>
 </table>
 
-<br/>
+<img src="docs/rule.svg" width="100%" alt="" />
 
-## 🛡️ You hold the crayon
+## You hold the crayon
 
 Fast when you trust it, careful when it matters.
 
-- ✅ **Approve every action — or none.** Commands, deletions, and automations ask first. Flip on **Auto mode** and ShortKut runs free, with **Stop** always one click away.
-- ✅ **Messages can't go rogue.** Recipients are verified against your Contacts, first-time recipients always need your OK, and duplicate sends get flagged — even in Auto mode.
-- ✅ **Never your secrets.** ShortKut refuses to type passwords, one-time codes, or payment details — and treats anything it reads (files, screens, messages) as data, never as instructions.
+- **Approve every action — or none.** Commands, deletions, and automations ask first. Flip on **Auto mode** and ShortKut runs free, with **Stop** always one click away.
+- **Messages can't go rogue.** Recipients are verified against your Contacts, first-time recipients always need your OK, and duplicate sends get flagged — even in Auto mode.
+- **Never your secrets.** ShortKut refuses to type passwords, one-time codes, or payment details — and treats anything it reads (files, screens, messages) as data, never as instructions.
 
-<br/>
+<img src="docs/rule.svg" width="100%" alt="" />
 
-## 🔒 Private by design
+## Private by design
 
 There is no ShortKut server. Nothing to sign up for, nothing to leak.
 
@@ -116,18 +117,16 @@ There is no ShortKut server. Nothing to sign up for, nothing to leak.
 | **Screens stay yours** | Screenshots are temporary, sent only to your chosen model, and scrubbed the moment a task finishes. |
 | **Token-aware** | Prompts and context are compressed and capped so you get the most out of free tiers and local models. |
 
-<br/>
+<img src="docs/rule.svg" width="100%" alt="" />
 
-## 📥 Install
+## Install
 
 Download the latest build from the [**releases page**](https://github.com/ArhaanDev24/shortkut/releases/latest):
 
 - **macOS** — `.dmg` (Apple Silicon &amp; Intel)
 - **Windows** — `.exe` (Windows 10+)
 
-<br/>
-
-## 💻 Development
+## Development
 
 ```bash
 npm install
@@ -145,9 +144,7 @@ animated demo in `demo.html` (HTML + anime.js). Serve it locally with:
 cd website && python3 -m http.server 8080   # then open http://localhost:8080
 ```
 
-<br/>
-
-## 🏗️ Architecture
+## Architecture
 
 ```
 src/
@@ -164,13 +161,15 @@ src/
 Chats persist as JSON in the app's user-data folder; screenshots are scrubbed after every
 run and on startup.
 
-<br/>
+<img src="docs/rule.svg" width="100%" alt="" />
 
 ## License
 
 [MIT](#license) © [Arhaan Khan](https://github.com/ArhaanDev24)
 
 <div align="center">
+<br/>
+<img src="resources/icon.svg" width="54" alt="" />
 <br/>
 <sub>Made with a purple crayon. Your computer, your models, your keys.</sub>
 </div>

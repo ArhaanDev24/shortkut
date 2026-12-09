@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 18" width="840" height="18" fill="none" role="presentation">
+  <style>
+    .r { stroke-linecap:round; fill:none; stroke-dasharray:900; stroke-dashoffset:900; animation: sketch 4s ease-in-out infinite; }
+    .r2 { animation-delay:-.5s; opacity:.5; }
+    @keyframes sketch { 0%{stroke-dashoffset:900} 45%,70%{stroke-dashoffset:0} 100%{stroke-dashoffset:-900} }
+  </style>
+  <path class="r"  stroke="#7444c8" stroke-width="4"   d="M8 10 C 150 3, 300 15, 440 8 S 700 13, 832 7"/>
+  <path class="r r2" stroke="#c8442f" stroke-width="2.5" d="M8 12 C 160 6, 310 16, 450 10 S 710 15, 832 10"/>
+</svg>
